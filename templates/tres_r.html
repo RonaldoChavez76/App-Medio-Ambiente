@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2 class="mb-4">Las 3 R del cuidado ambiental</h2>
+    <div class="row text-center">
+        <div class="col-md-4">
+            <div class="card h-100 border-success">
+                <div class="card-body">
+                    <h4 class="card-title text-success">Reducir</h4>
+                    <p class="card-text">Consumir solo lo necesario para disminuir desperdicios.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-primary">
+                <div class="card-body">
+                    <h4 class="card-title text-primary">Reutilizar</h4>
+                    <p class="card-text">Dar una segunda vida a los objetos antes de desecharlos.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-info">
+                <div class="card-body">
+                    <h4 class="card-title text-info">Reciclar</h4>
+                    <p class="card-text">Transformar residuos en nuevos productos útiles.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="mt-4 text-center">
+         <img src="{{ url_for('static', filename='images/reciclaje.jpg') }}" class="img-fluid rounded shadow" style="max-width: 600px;">
+    </div>
+{% endblock %}

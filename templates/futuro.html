@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>El planeta que dejaremos a nuestros hijos</h2>
+    <img src="{{ url_for('static', filename='images/futuro.jpg') }}" class="img-fluid rounded mb-3 w-100" style="max-height: 400px; object-fit: cover;">
+    <p class="fs-5">
+        Las decisiones que tomamos hoy impactarán directamente
+        la calidad de vida de las próximas generaciones. Es vital actuar ahora.
+    </p>
+{% endblock %}
